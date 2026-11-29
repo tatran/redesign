@@ -1504,3 +1504,137 @@ textarea.form-control {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   Visual Imagery & Embedded Map Enhancements
+   ========================================================================== */
+.hero-photo-banner {
+  margin-bottom: 1.5rem;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+  position: relative;
+  aspect-ratio: 16 / 9;
+}
+
+.hero-photo-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--transition-slow);
+}
+
+.network-status-card:hover .hero-photo-banner img {
+  transform: scale(1.03);
+}
+
+.visual-showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8rem;
+  margin-top: 3.5rem;
+}
+
+.showcase-img-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: all var(--transition-normal);
+}
+
+.showcase-img-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent-cyan);
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+}
+
+.showcase-img-wrap {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  position: relative;
+}
+
+.showcase-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.showcase-img-card:hover .showcase-img-wrap img {
+  transform: scale(1.06);
+}
+
+.showcase-caption {
+  padding: 1.35rem 1.5rem;
+}
+
+.showcase-caption h4 {
+  font-size: 1.08rem;
+  margin-bottom: 0.35rem;
+  color: var(--text-primary);
+}
+
+.showcase-caption p {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.about-hq-image {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  margin-bottom: 1.5rem;
+  aspect-ratio: 16 / 9;
+}
+
+.about-hq-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.map-embed-card {
+  margin-top: 3rem;
+  background: var(--card-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.map-embed-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1.25rem 1.8rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.map-embed-header h3 {
+  font-size: 1.15rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.map-embed-frame {
+  width: 100%;
+  height: 380px;
+  border: 0;
+  display: block;
+}
+
+[data-theme="dark"] .map-embed-frame {
+  filter: invert(90%) hue-rotate(180deg) contrast(95%);
+}
+
+@media (max-width: 960px) {
+  .visual-showcase-grid {
+    grid-template-columns: 1fr;
+  }
+}
