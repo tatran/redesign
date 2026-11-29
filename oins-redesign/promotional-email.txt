@@ -35,13 +35,17 @@ WHAT WE BUILT INTO YOUR REDESIGN:
    Complete JSON-LD local business schema, OpenGraph preview cards, sitemap.xml, and geographic targeting for Vernon, Kelowna & Lumby, BC.
 
 --------------------------------------------------------------------------------
-READY TO REVIEW THE REDESIGNED PROTOTYPE?
+PREVIEW YOUR LIVE REDESIGNED WEBSITE NOW:
 --------------------------------------------------------------------------------
-The code is completely built, validated, and pushed directly to your repository on the main branch. Let's schedule a brief 10-minute walkthrough!
+Test the Dark & Light mode toggle, bilingual EN/FR switcher, and Cyber Risk Calculator live in your browser:
 
-Direct Phone: (250) 260-4444
-Email: avery@oins.ca
-Web: https://www.oins.ca
+English Version: https://livingpixelstudios.com/redesign/oins-redesign/
+French Version:  https://livingpixelstudios.com/redesign/oins-redesign/index-fr.html
 
-Okanagan Integrated Network Services, Inc.
-798 Mabel Lake Road, Lumby, B.C. V0E-2G5 Canada
+If you'd like to discuss deploying this on oins.ca, just reply to this email.
+
+Best regards,
+Luboš Kostroš
+LivingPixel Studios
+Email: info@livingpixelstudios.com
+Web:   https://livingpixelstudios.com/
