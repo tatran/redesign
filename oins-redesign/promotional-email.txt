@@ -1,0 +1,47 @@
+================================================================================
+A High-Impact, Modern Cyber & Managed IT Web Portal for OINS
+Featuring Dark & Light Mode, Bilingual EN/FR, Cyber Risk Calculator & Neon DB
+================================================================================
+
+Dear Avery McNutt and the Okanagan Integrated Network Services Team,
+
+I recently analyzed the online presence of premier IT infrastructure and cybersecurity providers in the Thompson Okanagan and came across oins.ca.
+
+Your background and technical credentials speak volumes: with certifications spanning MCT, MCSE, CCNP (Cisco), CCSA (CheckPoint), MCNE, and CompTIA A+, combined with over 23 years of proven network engineering excellence, your firm represents the gold standard in enterprise networking. The glowing testimonial from The Goldman Law Firm in California—retaining your remote network services across borders—testifies to the reliability and caliber of your engineering.
+
+However, your current website at oins.ca is based on an older early-2000s table layout that is not mobile-responsive, lacks modern cybersecurity visual credibility, and misses opportunities to convert law firms, medical clinics, and corporations in Vernon and Kelowna into long-term managed service contracts.
+
+To demonstrate how OINS can command the market with an enterprise-grade digital flagship, I built a complete, production-ready website redesign crafted specifically for Okanagan Integrated Network Services, Inc.
+
+--------------------------------------------------------------------------------
+WHAT WE BUILT INTO YOUR REDESIGN:
+--------------------------------------------------------------------------------
+1. Dark & Light Cyber Aesthetic:
+   Futuristic, high-trust theme switch with sleek animations, glassmorphism, and heritage OINS red accents.
+
+2. Full Bilingual Support (English + French):
+   Flawless Canadian bilingual experience (EN-CA & FR-CA) with dedicated index pages and seamless language switcher.
+
+3. Interactive Cyber Risk Exposure Calculator:
+   Lets prospective business owners calculate their vulnerability score and estimated incident cost, driving inbound evaluation leads.
+
+4. Modern Remote Support Portal:
+   Automatic OS detection directing clients to instant Windows (.exe) and macOS (.dmg) QuickSupport downloads.
+
+5. Neon PostgreSQL Live Telemetry:
+   Automatically logs visitor timestamps, IPs, screen sizes, and referrer data directly into your `page_access_logs` database.
+
+6. Advanced SEO & Schema:
+   Complete JSON-LD local business schema, OpenGraph preview cards, sitemap.xml, and geographic targeting for Vernon, Kelowna & Lumby, BC.
+
+--------------------------------------------------------------------------------
+READY TO REVIEW THE REDESIGNED PROTOTYPE?
+--------------------------------------------------------------------------------
+The code is completely built, validated, and pushed directly to your repository on the main branch. Let's schedule a brief 10-minute walkthrough!
+
+Direct Phone: (250) 260-4444
+Email: avery@oins.ca
+Web: https://www.oins.ca
+
+Okanagan Integrated Network Services, Inc.
+798 Mabel Lake Road, Lumby, B.C. V0E-2G5 Canada

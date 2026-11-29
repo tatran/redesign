@@ -1,0 +1,5 @@
+# Robots.txt for Okanagan Integrated Network Services, Inc.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.oins.ca/sitemap.xml
