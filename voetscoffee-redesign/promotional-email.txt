@@ -1,0 +1,27 @@
+Subject: Modern Website Redesign Preview for Max Voets Coffee Roasting Ltd. (EN/FR + Dark/Light Mode)
+To: info@voetscoffee.com
+
+Hello Max Voets Coffee Roasting Team,
+
+Over 75 years of family-owned 100% Arabica roasting in Vernon, BC—including Tribal Java Organics, Fairtrade single origins, and commercial Schaerer & Nuova Simonelli espresso support—deserves a website that feels as rich and inviting as your coffee.
+
+While reviewing voetscoffee.com, we noticed the current site still relies on legacy Flash-era tables and fixed-width layouts that don't adapt to mobile visitors or modern local SEO. To show you what's possible, we built a complete, live interactive redesign prototype for Max Voets Coffee Roasting Ltd.—complimentary and with zero obligation:
+
+👉 Live Preview URLs:
+- English: https://livingpixelstudios.com/redesign/voetscoffee-redesign/
+- French:  https://livingpixelstudios.com/redesign/voetscoffee-redesign/index-fr.html
+
+Key Highlights of the New Redesign:
+1. Dark & Light Mode Switcher: Espresso Dark Mode and Warm Parchment Light Mode.
+2. Bilingual Support (EN + FR): Full English and Canadian French pages with bidirectional hreflang SEO.
+3. Interactive Wholesale & Custom Roast Estimator: Lets cafés, restaurants, and offices calculate weekly/monthly bean & equipment programs.
+4. High-Resolution Roastery Imagery & Embedded Google Map: Custom coffee photography and an interactive map centered on 2400 53rd Avenue, Vernon, BC.
+5. Technical SEO & Schema.org Markup: LocalBusiness JSON-LD, OpenGraph, Twitter Cards, sitemap.xml, and robots.txt.
+
+Would you be open to a quick 10-minute walkthrough this week? We can deploy this directly to your domain with zero downtime.
+
+Best regards,
+
+Luboš Kostroš · LivingPixel Studios
+Email: info@livingpixelstudios.com
+Web: https://livingpixelstudios.com/
