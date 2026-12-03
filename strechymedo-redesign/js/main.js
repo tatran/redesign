@@ -168,6 +168,7 @@ function getNestedTranslation(obj, path) {
  * Hero Picture Showcase Switcher
  */
 function initHeroPictureSwitcher() {
+  const heroCardWrap = document.getElementById('heroCardImgWrap');
   const mainHeroImg = document.getElementById('heroMainImg');
   const heroBadgeLoc = document.getElementById('heroBadgeLocation');
   const heroThumbs = document.querySelectorAll('.hero-thumb-btn');
@@ -179,6 +180,10 @@ function initHeroPictureSwitcher() {
       btn.classList.add('active');
       const newSrc = btn.getAttribute('data-img');
       const newLoc = btn.getAttribute('data-loc');
+      const newProject = btn.getAttribute('data-project');
+      if (heroCardWrap && newProject) {
+        heroCardWrap.setAttribute('data-project', newProject);
+      }
       if (newSrc) {
         mainHeroImg.style.opacity = '0.5';
         setTimeout(() => {

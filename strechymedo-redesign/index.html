@@ -346,7 +346,7 @@
         <!-- Right featured picture showcase -->
         <div class="hero-picture-col">
           <div class="hero-showcase-card">
-            <div class="hero-card-img-wrap" onclick="openLightbox('levoca', 0)">
+            <div class="hero-card-img-wrap" id="heroCardImgWrap" data-project="levoca" onclick="openLightbox(this.getAttribute('data-project') || 'levoca', 0)">
               <img src="images/project_01_levoca_1.jpg" alt="Strechy Medo - Prémiová realizácia Levoča" class="hero-main-img" id="heroMainImg" fetchpriority="high" decoding="async" width="520" height="380">
               
               <!-- Floating badges over the hero picture -->
@@ -362,19 +362,19 @@
 
             <!-- Mini Thumbnails Bar for quick picture switching -->
             <div class="hero-thumbs-bar">
-              <button class="hero-thumb-btn active" data-img="images/project_01_levoca_1.jpg" data-loc="📍 Levoča • Pálená škridla">
+              <button class="hero-thumb-btn active" data-project="levoca" data-img="images/project_01_levoca_1.jpg" data-loc="📍 Levoča • Pálená škridla">
                 <img src="images/project_01_levoca_1.jpg" alt="Levoča" loading="eager" decoding="async" width="80" height="48">
                 <span>Levoča</span>
               </button>
-              <button class="hero-thumb-btn" data-img="images/project_54_presov_titanzinok_1.jpg" data-loc="📍 Prešov • Falcovaný titánzinok">
+              <button class="hero-thumb-btn" data-project="presov" data-img="images/project_54_presov_titanzinok_1.jpg" data-loc="📍 Prešov • Falcovaný titánzinok">
                 <img src="images/project_54_presov_titanzinok_1.jpg" alt="Prešov Titánzinok" loading="eager" decoding="async" width="80" height="48">
                 <span>Prešov</span>
               </button>
-              <button class="hero-thumb-btn" data-img="images/project_34_lopusna_dolina_1.jpg" data-loc="📍 Lopušná Dolina • Plastový šindeľ">
+              <button class="hero-thumb-btn" data-project="lopusna" data-img="images/project_34_lopusna_dolina_1.jpg" data-loc="📍 Lopušná Dolina • Plastový šindeľ">
                 <img src="images/project_34_lopusna_dolina_1.jpg" alt="Lopušná Dolina" loading="eager" decoding="async" width="80" height="48">
                 <span>Tatry</span>
               </button>
-              <button class="hero-thumb-btn" data-img="images/project_05_horka_primovce_2.jpg" data-loc="📍 Hôrka Primovce • Šikmá strecha">
+              <button class="hero-thumb-btn" data-project="horka" data-img="images/project_05_horka_primovce_2.jpg" data-loc="📍 Hôrka Primovce • Šikmá strecha">
                 <img src="images/project_05_horka_primovce_2.jpg" alt="Hôrka" loading="eager" decoding="async" width="80" height="48">
                 <span>Hôrka</span>
               </button>
