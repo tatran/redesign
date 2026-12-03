@@ -44,7 +44,7 @@ const translations = {
     },
     "badges": {
       "b1": "🏔️ Odolnosť voči víchriciam a snehu",
-      "b2": "🔨 Remeselná precíznosť titánzinku",
+      "b2": "🔨 Remeselná precíznosť klampiarstva",
       "b3": "💧 Certifikované hydroizolácie",
       "b4": "🤝 Pevná zmluvná cena"
     },
@@ -354,7 +354,7 @@ const translations = {
     },
     "badges": {
       "b1": "🏔️ Built for heavy snow & storm winds",
-      "b2": "🔨 Precision standing seam titanzinc",
+      "b2": "🔨 Precision tinsmithing craftsmanship",
       "b3": "💧 Certified waterproofing membranes",
       "b4": "🤝 Guaranteed contract price"
     },
@@ -664,7 +664,7 @@ const translations = {
     },
     "badges": {
       "b1": "🏔️ Höchste Schnee- und Windlastbeständigkeit",
-      "b2": "🔨 Meisterhafte Stehfalztechnik aus Titanzink",
+      "b2": "🔨 Meisterhafte Spengler-Präzision",
       "b3": "💧 Zertifizierte PVC- & Bitumen-Abdichtung",
       "b4": "🤝 Garantierter Festpreis laut Vertrag"
     },
@@ -974,7 +974,7 @@ const translations = {
     },
     "badges": {
       "b1": "🏔️ Odporność na wichury i obciążenia śniegiem",
-      "b2": "🔨 Kunszt rąbka stojącego z tytan-cynku",
+      "b2": "🔨 Rzemieślnicza precyzja blacharstwa",
       "b3": "💧 Certyfikowane membrany hydroizolacyjne",
       "b4": "🤝 Gwarantowana stała cena umowna"
     },
@@ -1284,7 +1284,7 @@ const translations = {
     },
     "badges": {
       "b1": "🏔️ Hó- és szélviharálló kivitelezés",
-      "b2": "🔨 Precíz állókorcos titáncink technológia",
+      "b2": "🔨 Kézműves bádogos precizitás",
       "b3": "💧 Tanúsított PVC- és bitumenes vízszigetelés",
       "b4": "🤝 Garantált szerződéses fix ár"
     },
