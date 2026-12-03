@@ -238,19 +238,6 @@ const translations = {
       "step4Title": "4. Odovzdanie a záruka",
       "step4Desc": "Spoločne skontrolujeme každý detail, odovzdáme záručné listy na materiál i prácu a poskytujeme dlhoročný servis."
     },
-    "testimonials": {
-      "badge": "Referencie od zákazníkov",
-      "title": "Čo hovoria majitelia domov, ktorým sme zastrešili domov",
-      "t1Text": "„Pán Medvec a jeho partia nám robili strechu na drevenici v Lopušnej Doline. Plastový šindeľ vyzerá úžasne, odolal tohtoročným víchriciam bez jediného zaváhania. Prístup, dochvíľnosť a poriadok na jednotku s hviezdičkou.“",
-      "t1Author": "Ing. Peter Kováč",
-      "t1Loc": "Lopušná Dolina, Vysoké Tatry",
-      "t2Text": "„Mali sme veľký problém so zatekaním okolo komína a starých úžľabí na dome v Poprade-Veľkej. Miro prišiel, vyrobil na mieru novú čiapku komína a pretesnil celú plochu. Odvtedy ani kvapka. Odporúčam všetkými desiatimi.“",
-      "t2Author": "Marta Janigová",
-      "t2Loc": "Poprad - Veľká",
-      "t3Text": "„Na novostavbe v Levoči sme chceli špičkové klampiarstvo a škridlu Tondach. Výsledok predčil očakávania. Detaily lemovaní a žľabov sú hotové umelecké dielo. Pevná cena bola dodržaná do posledného centu.“",
-      "t3Author": "Michal Rusnák",
-      "t3Loc": "Levoča"
-    },
     "faq": {
       "badge": "Odpovede na vaše otázky",
       "title": "Často kladené otázky",
@@ -560,19 +547,6 @@ const translations = {
       "step3Desc": "We handle material delivery, strict safety, meticulous installation, and ensure a spotless jobsite every single day.",
       "step4Title": "4. Handover & Long Warranty",
       "step4Desc": "We inspect every detail with you, hand over comprehensive material and labor warranties, and provide ongoing support."
-    },
-    "testimonials": {
-      "badge": "Client Testimonials",
-      "title": "What Homeowners Say About Strechy Medo",
-      "t1Text": "“Miro and his crew did the roof on our wooden chalet in Lopušná Dolina. The synthetic shingles look stunning and handled this winter's gales without a flinch. Punctuality, cleanliness, and craftsmanship were simply top tier.”",
-      "t1Author": "Peter Kováč",
-      "t1Loc": "Lopušná Dolina, High Tatras",
-      "t2Text": "“We had persistent leaks around our chimney and valleys in Poprad-Veľká. Miro came, crafted a bespoke chimney cap, and resealed the entire perimeter. Not a single drop since. Highly recommended!”",
-      "t2Author": "Marta Janigová",
-      "t2Loc": "Poprad - Veľká",
-      "t3Text": "“For our new home in Levoča, we wanted premium tinsmithing with Tondach tiles. The result exceeded all our expectations. The flashings are works of art, and the contracted price was kept to the exact cent.”",
-      "t3Author": "Michal Rusnák",
-      "t3Loc": "Levoča"
     },
     "faq": {
       "badge": "Answers to Common Questions",
@@ -884,19 +858,6 @@ const translations = {
       "step4Title": "4. Abnahme & Langzeitgarantie",
       "step4Desc": "Gemeinsame Endkontrolle jedes Details, Übergabe der Garantieurkunden für Material & Arbeit sowie langfristiger Kundenservice."
     },
-    "testimonials": {
-      "badge": "Kundenstimmen",
-      "title": "Was Hausbesitzer über Strechy Medo sagen",
-      "t1Text": "„Herr Medvec und sein Team haben das Dach unseres Blockhauses in Lopušná Dolina eingedeckt. Die Kunststoffschindeln sehen fantastisch aus und haben dem letzten Wintersturm mühelos getrotzt. Pünktlichkeit und Sauberkeit top!“",
-      "t1Author": "Peter Kováč",
-      "t1Loc": "Lopušná Dolina, Hohe Tatra",
-      "t2Text": "„Wir hatten ständige Undichtigkeiten rund um den Kamin in Poprad-Veľká. Miro kam, baute eine maßgefertigte Kaminhaube und dichte alles perfekt ab. Seitdem kein Tropfen mehr. Wärmste Empfehlung!“",
-      "t2Author": "Marta Janigová",
-      "t2Loc": "Poprad - Veľká",
-      "t3Text": "„Für unseren Neubau in Levoča wünschten wir uns erstklassige Spenglerarbeit mit Tondach-Ziegeln. Das Ergebnis ist ein Traum. Die Blechdetails sind wahre Kunstwerke. Der Festpreis wurde exakt eingehalten.“",
-      "t3Author": "Michal Rusnák",
-      "t3Loc": "Levoča"
-    },
     "faq": {
       "badge": "Antworten auf Ihre Fragen",
       "title": "Häufig gestellte Fragen",
@@ -1207,19 +1168,6 @@ const translations = {
       "step4Title": "4. Odbiór i wieloletnia gwarancja",
       "step4Desc": "Wspólnie sprawdzamy każdy detal, przekazujemy karty gwarancyjne na materiały i robociznę oraz zapewniamy stały serwis."
     },
-    "testimonials": {
-      "badge": "Opinie klientów",
-      "title": "Co mówią właściciele domów, którym daliśmy bezpieczny dach",
-      "t1Text": "„Pan Medvec i jego ekipa kładli dach na naszej drewnianej chacie w Dolinie Łopusznej. Gont syntetyczny prezentuje się wspaniale i przetrwał tegoroczne tatrzańskie wichury bez najmniejszego problemu. Punktualność, czystość i rzemiosło na najwyższym poziomie!”",
-      "t1Author": "Peter Kováč",
-      "t1Loc": "Dolina Łopuszna, Wysokie Tatry",
-      "t2Text": "„Mieliśmy uciążliwy problem z przeciekaniem wokół komina w Popradzie-Wielkiej. Miro przyjechał, wykonał na wymiar nową czapę komina i uszczelnił całą połać. Od tego czasu ani kropli. Zdecydowanie polecam!”",
-      "t2Author": "Marta Janigová",
-      "t2Loc": "Poprad - Veľká",
-      "t3Text": "„Przy budowie nowego domu w Lewoczy zależało nam na perfekcyjnym blacharstwie i dachówce Tondach. Rezultat przerósł oczekiwania. Obróbki są prawdziwym dziełem sztuki, a cena została dotrzymana do ostatniego centa.”",
-      "t3Author": "Michal Rusnák",
-      "t3Loc": "Lewocza"
-    },
     "faq": {
       "badge": "Odpowiedzi na pytania",
       "title": "Często zadawane pytania",
@@ -1529,19 +1477,6 @@ const translations = {
       "step3Desc": "Gondoskodunk az anyagszállításról, a biztonságról, a hibátlan szerelésről, és minden munkanap végén rendet hagyunk magunk után.",
       "step4Title": "4. Átadás és garanciavállalás",
       "step4Desc": "Közösen ellenőrzünk minden részletet, átadjuk az anyag- és munkadíjgaranciát, és hosszú távú szervizt biztosítunk."
-    },
-    "testimonials": {
-      "badge": "Ügyfeleink véleménye",
-      "title": "Mit mondanak a háztulajdonosok, akiknek biztonságos tetőt építettünk?",
-      "t1Text": "„Medvec úr és csapata fedte be a gerendaházunkat a Lopušná-völgyben. A műanyag zsindely csodásan néz ki, és az idei tátrai téli viharok meg sem kottyantak neki. Pontosság, tisztaság és szakértelem csillagos ötös!”",
-      "t1Author": "Kováč Péter",
-      "t1Loc": "Lopušná-völgy, Magas-Tátra",
-      "t2Text": "„Tartós beázási problémánk volt a kémény körül Poprád-Felkán. Miro eljött, méretre gyártott egy új kéményfedőt és újraszigetelte a felületet. Azóta egyetlen csepp sem jutott be. Jó szívvel ajánlom mindenkinek!”",
-      "t2Author": "Janiga Márta",
-      "t2Loc": "Poprád - Felka",
-      "t3Text": "„Lőcsei új építésű házunknál elsőrangú bádogosmunkát és Tondach cserepet szerettünk volna. Az eredmény minden várakozást felülmúlt. A bádogos lemezmunkák valóságos műalkotások, a megállapodott árat pedig fillérre betartották.”",
-      "t3Author": "Rusnák Mihály",
-      "t3Loc": "Lőcse (Levoča)"
     },
     "faq": {
       "badge": "Válaszok a kérdésekre",
