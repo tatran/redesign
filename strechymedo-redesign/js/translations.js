@@ -266,7 +266,7 @@ const translations = {
       "locVal": "Poprad & Spišský región, Slovensko",
       "hoursLabel": "Pracovná doba:",
       "hoursVal": "Po – So: 7:00 – 18:00 (Havarijné stavy nonstop)",
-      "formTitle": "Kontaktný & Popytový formulár",
+      "formTitle": "Kontaktný formulár",
       "formName": "Meno a priezvisko *",
       "formPhone": "Telefónne číslo *",
       "formEmail": "Váš E-mail *",
