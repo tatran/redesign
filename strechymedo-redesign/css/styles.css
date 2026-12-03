@@ -906,7 +906,7 @@ h1, h2, h3, h4, h5 {
   background: linear-gradient(135deg, #059669 0%, #10b981 100%);
   color: #fff;
   padding: 0.95rem 2rem;
-  border-radius: var(--radius-full);
+  border-radius: 10px;
   font-weight: 700;
   font-size: 1.05rem;
   display: inline-flex;
@@ -927,7 +927,7 @@ h1, h2, h3, h4, h5 {
   color: #fff;
   border: 1px solid rgba(255, 255, 255, 0.2);
   padding: 0.95rem 2rem;
-  border-radius: var(--radius-full);
+  border-radius: 10px;
   font-weight: 600;
   font-size: 1.05rem;
   display: inline-flex;
@@ -1582,7 +1582,7 @@ h1, h2, h3, h4, h5 {
   font-weight: 700;
   font-size: 0.95rem;
   padding: 0.8rem 1.6rem;
-  border-radius: var(--radius-full);
+  border-radius: 10px;
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -2138,7 +2138,7 @@ h1, h2, h3, h4, h5 {
   font-weight: 700;
   font-size: 1.05rem;
   padding: 1rem;
-  border-radius: var(--radius-full);
+  border-radius: 10px;
   box-shadow: var(--shadow-copper);
 }
 
