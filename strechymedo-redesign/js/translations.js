@@ -15,7 +15,7 @@ const translations = {
     },
     "nav": {
       "brand": "STRECHY MEDO",
-      "brandSub": "Miro Medvec • Strechy & Klampiarstvo",
+      "brandSub": "Strechy & Klampiarstvo",
       "services": "Služby",
       "portfolio": "Realizácie",
       "calculator": "Kalkulačka",
@@ -30,7 +30,7 @@ const translations = {
       "badge": "🛡️ Klampiari & strechári Poprad • Vysoké Tatry",
       "title": "Strechy pripravené na",
       "titleHighlight": "tatranské zimy.",
-      "subtitle": "Kompletné realizácie a rekonštrukcie striech, prémiové falcované titánzinky, plastové i asfaltové šindle, precízne klampiarske prvky a nekompromisné hydroizolácie.",
+      "subtitle": "Kompletné realizácie a rekonštrukcie striech, prémiová falcovaná krytina, plastové i asfaltové šindle, precízne klampiarske prvky a hydroizolácie z PVC fólie.",
       "ctaQuote": "Nezáväzná cenová ponuka",
       "ctaPortfolio": "Pozrieť realizácie",
       "stat1Number": "15+",
@@ -51,7 +51,7 @@ const translations = {
     "services": {
       "sectionBadge": "Naše Špecializácie",
       "sectionTitle": "Kompletné strešné riešenia bez kompromisov",
-      "sectionDesc": "Od drevených krovov cez falcovaný plech až po moderné hydroizolácie plochých striech. Každý detail realizujeme s dôrazom na dlhovekosť.",
+      "sectionDesc": "Od falcovaného plechu až po moderné hydroizolácie plochých striech. Každý detail realizujeme s dôrazom na dlhovekosť.",
       "s1Title": "Šikmé strechy & Pokrývačstvo",
       "s1Desc": "Montáž škridlových krytín (pálená a betónová škridla), plechových krytín a debnenia. Presná pokládka s vetracími pásmi a parozábranami.",
       "s1List": [
@@ -59,7 +59,7 @@ const translations = {
         "Kompletný krov a latovanie",
         "Difúzne a poistné fólie"
       ],
-      "s2Title": "Falcovaný plech & Titánzinok",
+      "s2Title": "Falcovaný plech",
       "s2Desc": "Špičkové klampiarske remeslo. Dvojitá stojatá drážka, titánzinkové plechy Rheinzink/VMZINC a hliník Prefa pre modernú architektúru aj horské domy.",
       "s2List": [
         "Trvácnosť 80+ rokov bez údržby",
@@ -254,7 +254,7 @@ const translations = {
     },
     "contact": {
       "badge": "Začnite konzultáciou",
-      "title": "Získajte bezplatnú obhliadku a cenovú ponuku",
+      "title": "Získajte obhliadku a cenovú ponuku",
       "subtitle": "Ozvite sa nám telefonicky, cez WhatsApp, správou na Instagrame alebo vyplňte formulár nižšie. Odpovedáme obratom.",
       "phoneLabel": "Telefón (priamy kontakt):",
       "phoneVal": "+421 903 142 773",
@@ -325,7 +325,7 @@ const translations = {
     },
     "nav": {
       "brand": "STRECHY MEDO",
-      "brandSub": "Miro Medvec • Roofing & Tinsmithing",
+      "brandSub": "Roofing & Tinsmithing",
       "services": "Services",
       "portfolio": "Projects",
       "calculator": "Calculator",
@@ -340,7 +340,7 @@ const translations = {
       "badge": "🛡️ Roofers & Tinsmiths Poprad • High Tatras",
       "title": "Roofs engineered for",
       "titleHighlight": "harsh alpine winters.",
-      "subtitle": "Complete new installations and roof restorations, premium standing seam titanzinc, synthetic and bitumen shingles, custom chimney craft, and zero-compromise waterproofing.",
+      "subtitle": "Complete new installations and roof restorations, premium standing seam roofing, synthetic and bitumen shingles, precision tinsmithing elements, and PVC membrane waterproofing.",
       "ctaQuote": "Free Non-Binding Quote",
       "ctaPortfolio": "Explore Our Work",
       "stat1Number": "15+",
@@ -361,7 +361,7 @@ const translations = {
     "services": {
       "sectionBadge": "Our Expertise",
       "sectionTitle": "Comprehensive Roofing Solutions Without Compromise",
-      "sectionDesc": "From heavy timber trusses to standing seam zinc and modern flat roof membrane systems. Every joint is crafted for multi-decade durability.",
+      "sectionDesc": "From standing seam metal to modern flat roof waterproofing membranes. Every detail is crafted for multi-decade durability.",
       "s1Title": "Pitched Roofs & Tiling",
       "s1Desc": "Installation of clay and concrete tiles, slate-look sheets, and structural timber battening. Precision layout with breathable underlayment and ridge ventilation.",
       "s1List": [
@@ -369,7 +369,7 @@ const translations = {
         "Full roof carpentry & battening",
         "High-performance vapor barriers"
       ],
-      "s2Title": "Standing Seam Titanzinc & Metal",
+      "s2Title": "Standing Seam Metal",
       "s2Desc": "Supreme tinsmith mastery. Double standing seams with Rheinzink, VMZINC, and Prefa aluminum for contemporary architecture and alpine homes.",
       "s2List": [
         "80+ years maintenance-free lifespan",
@@ -564,7 +564,7 @@ const translations = {
     },
     "contact": {
       "badge": "Start Your Project",
-      "title": "Request a Free Inspection & Quotation",
+      "title": "Request an Inspection & Quotation",
       "subtitle": "Get in touch by phone, WhatsApp, Instagram DM, or simply submit the quick inquiry form below. We respond promptly.",
       "phoneLabel": "Phone (Direct Master Line):",
       "phoneVal": "+421 903 142 773",
@@ -635,7 +635,7 @@ const translations = {
     },
     "nav": {
       "brand": "STRECHY MEDO",
-      "brandSub": "Miro Medvec • Dachdecker- & Spengler-Handwerk",
+      "brandSub": "Dachdecker- & Spengler-Handwerk",
       "services": "Leistungen",
       "portfolio": "Projekte",
       "calculator": "Rechner",
@@ -650,7 +650,7 @@ const translations = {
       "badge": "🛡️ Dachdecker & Spengler Poprad • Hohe Tatra",
       "title": "Dächer gerüstet für",
       "titleHighlight": "alpine Winterstürme.",
-      "subtitle": "Komplette Neueindeckungen und Sanierungen, hochwertiger Stehfalz aus Titanzink, Schindeln für Holzhäuser, maßgeschneiderte Kaminverkleidungen und kompromisslose Bauwerksabdichtung.",
+      "subtitle": "Komplette Neueindeckungen und Sanierungen, hochwertige Stehfalzdächer, Kunststoff- und Bitumenschindeln, präzise Spenglerelemente sowie Abdichtungen aus PVC-Folie.",
       "ctaQuote": "Kostenloses Angebot",
       "ctaPortfolio": "Projekte ansehen",
       "stat1Number": "15+",
@@ -671,7 +671,7 @@ const translations = {
     "services": {
       "sectionBadge": "Unsere Fachgebiete",
       "sectionTitle": "Ganzheitliche Dachlösungen ohne Kompromisse",
-      "sectionDesc": "Vom massiven Dachstuhl über elegante Stehfalzdeckungen bis hin zu modernen Flachdach-Abdichtungen. Jedes Detail wird auf maximale Langlebigkeit ausgelegt.",
+      "sectionDesc": "Von der Stehfalzdeckung bis hin zu modernen Flachdach-Abdichtungen. Jedes Detail wird auf maximale Langlebigkeit ausgelegt.",
       "s1Title": "Steildächer & Ziegeleindeckung",
       "s1Desc": "Verlegung von Tonziegeln, Betondachsteinen und Schieferoptik-Eindeckungen samt Lattung, diffusionsoffenen Unterspannbahnen und Firstentlüftung.",
       "s1List": [
@@ -679,7 +679,7 @@ const translations = {
         "Komplette Holzbau- und Lattenkonstruktion",
         "Hochwertige Dampfbremsen & Unterdächer"
       ],
-      "s2Title": "Stehfalzdeckung & Titanzink",
+      "s2Title": "Stehfalzdeckung",
       "s2Desc": "Höchste Spenglerkunst. Doppelstehfalz mit Rheinzink, VMZINC und Prefa Aluminium für anspruchsvolle moderne Architektur und Berghäuser.",
       "s2List": [
         "Über 80 Jahre wartungsfreie Lebensdauer",
@@ -874,7 +874,7 @@ const translations = {
     },
     "contact": {
       "badge": "Projekt starten",
-      "title": "Kostenlose Besichtigung & Angebot anfordern",
+      "title": "Besichtigung & Angebot anfordern",
       "subtitle": "Kontaktieren Sie uns telefonisch, per WhatsApp, Instagram-Direktnachricht oder über das Formular. Wir antworten umgehend.",
       "phoneLabel": "Telefon (Direktkontakt Meister):",
       "phoneVal": "+421 903 142 773",
@@ -945,7 +945,7 @@ const translations = {
     },
     "nav": {
       "brand": "STRECHY MEDO",
-      "brandSub": "Miro Medvec • Dekarstwo & Blacharstwo",
+      "brandSub": "Dekarstwo & Blacharstwo",
       "services": "Usługi",
       "portfolio": "Realizacje",
       "calculator": "Kalkulator",
@@ -960,7 +960,7 @@ const translations = {
       "badge": "🛡️ Dekarze & Blacharze Poprad • Tatry",
       "title": "Dachy przygotowane na",
       "titleHighlight": "tatrzańskie zimy.",
-      "subtitle": "Kompleksowe wykonawstwo i renowacje dachów, luksusowy rąbek stojący z tytan-cynku, gonty syntetyczne i bitumiczne, precyzyjne obróbki blacharskie i bezkompromisowe hydroizolacje.",
+      "subtitle": "Kompleksowe wykonawstwo i renowacje dachów, wysokiej klasy pokrycie na rąbek stojący, gonty syntetyczne i bitumiczne, precyzyjne obróbki blacharskie oraz hydroizolacje z folii PVC.",
       "ctaQuote": "Bezpłatna wycena",
       "ctaPortfolio": "Zobacz realizacje",
       "stat1Number": "15+",
@@ -981,7 +981,7 @@ const translations = {
     "services": {
       "sectionBadge": "Nasze Specjalizacje",
       "sectionTitle": "Kompleksowe rozwiązania dachowe bez kompromisów",
-      "sectionDesc": "Od tradycyjnych więźb dachowych, przez rąbek stojący, aż po nowoczesne membrany dachów płaskich. Każdy detal tworzymy z myślą o trwałości na pokolenia.",
+      "sectionDesc": "Od blachy na rąbek stojący aż po nowoczesne hydroizolacje dachów płaskich. Każdy detal tworzymy z myślą o trwałości na pokolenia.",
       "s1Title": "Dachy skośne & Układanie dachówki",
       "s1Desc": "Montaż dachówek ceramicznych i betonowych, ołacenie i deskowanie. Precyzyjne układanie z taśmami kalenicowymi i membranami paroprzepuszczalnymi.",
       "s1List": [
@@ -989,7 +989,7 @@ const translations = {
         "Kompletna więźba dachowa i ołacenie",
         "Folie i membrany wysokoparoprzepuszczalne"
       ],
-      "s2Title": "Blacha na rąbek & Tytan-cynk",
+      "s2Title": "Blacha na rąbek",
       "s2Desc": "Najwyższa sztuka blacharska. Podwójny rąbek stojący z tytan-cynku Rheinzink/VMZINC oraz aluminium Prefa dla nowoczesnej architektury i domów górskich.",
       "s2List": [
         "Trwałość ponad 80 lat bez konserwacji",
@@ -1184,7 +1184,7 @@ const translations = {
     },
     "contact": {
       "badge": "Rozpocznij konsultację",
-      "title": "Zamów bezpłatne oględziny i wycenę",
+      "title": "Zamów oględziny i wycenę",
       "subtitle": "Skontaktuj się z nami telefonicznie, przez WhatsApp, wiadomość na Instagramie lub wypełnij poniższy formularz. Odpowiadamy niezwłocznie.",
       "phoneLabel": "Telefon (bezpośredni kontakt do mistrza):",
       "phoneVal": "+421 903 142 773",
@@ -1255,7 +1255,7 @@ const translations = {
     },
     "nav": {
       "brand": "STRECHY MEDO",
-      "brandSub": "Miro Medvec • Tetőfedés & Bádogosipar",
+      "brandSub": "Tetőfedés & Bádogosipar",
       "services": "Szolgáltatások",
       "portfolio": "Munkáink",
       "calculator": "Kalkulátor",
@@ -1270,7 +1270,7 @@ const translations = {
       "badge": "🛡️ Tetőfedők & Bádogosok Poprád • Magas-Tátra",
       "title": "Tetők, amelyek ellenállnak a",
       "titleHighlight": "tátrai teleknek.",
-      "subtitle": "Komplett új tetők kivitelezése és felújítása, prémium korcolt titáncink lemez, műanyag és bitumenes zsindelyek, precíz bádogos elemek és kompromisszummentes vízszigetelés.",
+      "subtitle": "Komplett új tetők kivitelezése és felújítása, prémium korcolt lemezfedés, műanyag és bitumenes zsindelyek, precíz bádogos elemek és PVC fóliás vízszigetelés.",
       "ctaQuote": "Ingyenes árajánlat",
       "ctaPortfolio": "Referenciák megtekintése",
       "stat1Number": "15+",
@@ -1291,7 +1291,7 @@ const translations = {
     "services": {
       "sectionBadge": "Szakterületeink",
       "sectionTitle": "Komplett tetőmegoldások kompromisszumok nélkül",
-      "sectionDesc": "A hagyományos fa tetőszerkezetektől az elegáns korcolt lemezfedésen át a modern lapostetős szigetelésig. Minden részletet évtizedes tartósságra tervezünk.",
+      "sectionDesc": "A korcolt lemezfedéstől a modern lapostetős vízszigetelésig. Minden részletet évtizedes tartósságra tervezünk.",
       "s1Title": "Magastetők & Cserépfedés",
       "s1Desc": "Kerámia és beton tetőcserepek felrakása, lécezés és deszkázás. Precíz elhelyezés szellőzőszalagokkal és páraáteresztő tetőfóliákkal.",
       "s1List": [
@@ -1299,7 +1299,7 @@ const translations = {
         "Komplett ácsszerkezet és lécezés",
         "Korszerű páraáteresztő fóliák"
       ],
-      "s2Title": "Korcolt lemezfedés & Titáncink",
+      "s2Title": "Korcolt lemezfedés",
       "s2Desc": "A legmagasabb szintű bádogosmesterség. Kettős állókorc Rheinzink, VMZINC és Prefa alumínium lemezekkel modern épületekhez és hegyi házakhoz.",
       "s2List": [
         "80+ év gondozásmentes élettartam",
@@ -1494,7 +1494,7 @@ const translations = {
     },
     "contact": {
       "badge": "Kezdjük egyeztetéssel",
-      "title": "Kérjen ingyenes felmérést és árajánlatot",
+      "title": "Kérjen felmérést és árajánlatot",
       "subtitle": "Vegye fel velünk a kapcsolatot telefonon, WhatsAppon, Instagram-üzenetben vagy az alábbi űrlap kitöltésével. Rövid időn belül válaszolunk.",
       "phoneLabel": "Telefon (közvetlen mestervonal):",
       "phoneVal": "+421 903 142 773",
